@@ -5,7 +5,7 @@
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0E1015",
+  "background_color": "#1E2530",
   "theme_color": "#0E1015",
   "lang": "en",
   "icons": [
