@@ -779,7 +779,7 @@ footer a:hover{text-decoration:underline}
     d.innerHTML=h; d.value=st.den;
     h=''; for(i=1;i<=4;i++) h+='<option value="'+i+'">'+esc(lg.views[i-1])+'</option>';
     v.innerHTML=h; v.value=String(st.tab);
-    d.setAttribute('aria-label',lg.den.frn_net+' / '+lg.den.total_assets); v.setAttribute('aria-label',lg.views.join(' / '));
+    d.setAttribute('aria-label',Array.prototype.map.call(d.options,function(o){return o.text;}).join(' / ')); v.setAttribute('aria-label',lg.views.join(' / '));
   }
   function setInfo(open){ $('fedr-info').classList.toggle('open',open); $('fedr-info-btn').setAttribute('aria-expanded',open?'true':'false'); }
   function applyView(){ $('fedr-vinfo').innerHTML=viewHtml(); $('fedr-vbtn').textContent=L().viewBtn+($('fedr-vinfo').classList.contains('open')?' \u25B4':' \u25BE'); }
